@@ -1,0 +1,613 @@
+{
+    "id": "4a7cdb14-f535-4923-861b-59ba2c7ee043",
+    "revision": 0,
+    "last_node_id": 74,
+    "last_link_id": 125,
+    "nodes": [
+        {
+            "id": 50,
+            "type": "PreviewAny",
+            "pos": [
+                -188.43724060058594,
+                2147.539794921875
+            ],
+            "size": [
+                552.7586059570312,
+                174.5865936279297
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "source",
+                    "name": "source",
+                    "type": "*",
+                    "link": 100
+                }
+            ],
+            "outputs": [],
+            "properties": {
+                "cnr_id": "comfy-core",
+                "ver": "0.3.57",
+                "Node name for S&R": "PreviewAny"
+            },
+            "widgets_values": []
+        },
+        {
+            "id": 26,
+            "type": "LoadAudio",
+            "pos": [
+                -1616.536865234375,
+                1633.01513671875
+            ],
+            "size": [
+                240,
+                136
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "audio",
+                    "name": "audio",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "audio"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "audioUI",
+                    "name": "audioUI",
+                    "type": "AUDIO_UI",
+                    "widget": {
+                        "name": "audioUI"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "choose file to upload",
+                    "name": "upload",
+                    "type": "AUDIOUPLOAD",
+                    "widget": {
+                        "name": "upload"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "AUDIO",
+                    "name": "AUDIO",
+                    "type": "AUDIO",
+                    "links": [
+                        123
+                    ]
+                }
+            ],
+            "properties": {
+                "cnr_id": "comfy-core",
+                "ver": "0.3.39",
+                "Node name for S&R": "LoadAudio",
+                "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+                "me_talking.wav",
+                null,
+                null
+            ]
+        },
+        {
+            "id": 51,
+            "type": "CharacterVoicesNode",
+            "pos": [
+                -1219.7586669921875,
+                1617.591552734375
+            ],
+            "size": [
+                232.96051025390625,
+                146.08004760742188
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "opt_audio_input",
+                    "name": "opt_audio_input",
+                    "shape": 7,
+                    "type": "AUDIO",
+                    "link": 123
+                },
+                {
+                    "localized_name": "voice_name",
+                    "name": "voice_name",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "voice_name"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "reference_text",
+                    "name": "reference_text",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "reference_text"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "opt_narrator",
+                    "name": "opt_narrator",
+                    "type": "NARRATOR_VOICE",
+                    "links": [
+                        114
+                    ]
+                },
+                {
+                    "localized_name": "character_name",
+                    "name": "character_name",
+                    "type": "STRING",
+                    "links": null
+                }
+            ],
+            "properties": {
+                "cnr_id": "tts_audio_suite",
+                "ver": "ee95cad1f155eceb1442723c7f351949b30361e3",
+                "Node name for S&R": "CharacterVoicesNode"
+            },
+            "widgets_values": [
+                "voices_examples/David_Attenborough CC3.wav",
+                ""
+            ],
+            "color": "#432",
+            "bgcolor": "#653"
+        },
+        {
+            "id": 73,
+            "type": "ChatterBoxOfficial23LangEngineNode",
+            "pos": [
+                -1732.408447265625,
+                1981.4644775390625
+            ],
+            "size": [
+                342.2203063964844,
+                250
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "model_version",
+                    "name": "model_version",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "model_version"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "language",
+                    "name": "language",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "language"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "device",
+                    "name": "device",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "device"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "exaggeration",
+                    "name": "exaggeration",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "exaggeration"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "temperature",
+                    "name": "temperature",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "temperature"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "cfg_weight",
+                    "name": "cfg_weight",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "cfg_weight"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "repetition_penalty",
+                    "name": "repetition_penalty",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "repetition_penalty"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "min_p",
+                    "name": "min_p",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "min_p"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "top_p",
+                    "name": "top_p",
+                    "type": "FLOAT",
+                    "widget": {
+                        "name": "top_p"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "TTS_engine",
+                    "name": "TTS_engine",
+                    "type": "TTS_ENGINE",
+                    "links": [
+                        124
+                    ]
+                }
+            ],
+            "properties": {
+                "cnr_id": "tts_audio_suite",
+                "ver": "4.11.25",
+                "Node name for S&R": "ChatterBoxOfficial23LangEngineNode"
+            },
+            "widgets_values": [
+                "v2",
+                "Arabic",
+                "auto",
+                0.5,
+                0.8,
+                0.5,
+                2,
+                0.05,
+                1
+            ]
+        },
+        {
+            "id": 43,
+            "type": "PrimitiveStringMultiline",
+            "pos": [
+                -1332.7667236328125,
+                2129.231689453125
+            ],
+            "size": [
+                620,
+                1100
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "value",
+                    "name": "value",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "value"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "STRING",
+                    "name": "STRING",
+                    "type": "STRING",
+                    "links": [
+                        122
+                    ]
+                }
+            ],
+            "properties": {
+                "cnr_id": "comfy-core",
+                "ver": "0.3.40",
+                "Node name for S&R": "PrimitiveStringMultiline",
+                "widget_ue_connectable": {}
+            },
+            "widgets_values": [
+                "[Narrator]وسنرى كيفية سرد القسص وتغيير الصوت واللغة بنص واحد\n[en:Woman] yes Chatterbox is really a great T T S engine\n[Narrator] فابقى معنا للنهاية\n"
+            ]
+        },
+        {
+            "id": 47,
+            "type": "UnifiedTTSTextNode",
+            "pos": [
+                -657.041015625,
+                1982.4339599609375
+            ],
+            "size": [
+                400,
+                324
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "TTS_engine",
+                    "name": "TTS_engine",
+                    "type": "TTS_ENGINE",
+                    "link": 124
+                },
+                {
+                    "localized_name": "opt_narrator",
+                    "name": "opt_narrator",
+                    "shape": 7,
+                    "type": "*",
+                    "link": 114
+                },
+                {
+                    "localized_name": "text",
+                    "name": "text",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "text"
+                    },
+                    "link": 122
+                },
+                {
+                    "localized_name": "narrator_voice",
+                    "name": "narrator_voice",
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "narrator_voice"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "seed",
+                    "name": "seed",
+                    "type": "INT",
+                    "widget": {
+                        "name": "seed"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "enable_chunking",
+                    "name": "enable_chunking",
+                    "shape": 7,
+                    "type": "BOOLEAN",
+                    "widget": {
+                        "name": "enable_chunking"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "max_chars_per_chunk",
+                    "name": "max_chars_per_chunk",
+                    "shape": 7,
+                    "type": "INT",
+                    "widget": {
+                        "name": "max_chars_per_chunk"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "chunk_combination_method",
+                    "name": "chunk_combination_method",
+                    "shape": 7,
+                    "type": "COMBO",
+                    "widget": {
+                        "name": "chunk_combination_method"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "silence_between_chunks_ms",
+                    "name": "silence_between_chunks_ms",
+                    "shape": 7,
+                    "type": "INT",
+                    "widget": {
+                        "name": "silence_between_chunks_ms"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "enable_audio_cache",
+                    "name": "enable_audio_cache",
+                    "shape": 7,
+                    "type": "BOOLEAN",
+                    "widget": {
+                        "name": "enable_audio_cache"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "batch_size",
+                    "name": "batch_size",
+                    "shape": 7,
+                    "type": "INT",
+                    "widget": {
+                        "name": "batch_size"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [
+                {
+                    "localized_name": "audio",
+                    "name": "audio",
+                    "type": "AUDIO",
+                    "links": [
+                        125
+                    ]
+                },
+                {
+                    "localized_name": "generation_info",
+                    "name": "generation_info",
+                    "type": "STRING",
+                    "links": [
+                        100
+                    ]
+                }
+            ],
+            "properties": {
+                "cnr_id": "tts_audio_suite",
+                "ver": "ee95cad1f155eceb1442723c7f351949b30361e3",
+                "Node name for S&R": "UnifiedTTSTextNode"
+            },
+            "widgets_values": [
+                "Hello! This is unified TTS with character switching support.\n[Alice] Hi there! I'm Alice speaking with the selected TTS engine.\n[Bob] And I'm Bob! This works with any TTS engine.\nBack to the main narrator voice for the conclusion.",
+                "none",
+                1552347952,
+                "fixed",
+                true,
+                400,
+                "auto",
+                100,
+                true,
+                0
+            ],
+            "color": "#223",
+            "bgcolor": "#335"
+        },
+        {
+            "id": 74,
+            "type": "SaveAudio",
+            "pos": [
+                -170.92173767089844,
+                1976.5687255859375
+            ],
+            "size": [
+                270,
+                112
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+                {
+                    "localized_name": "audio",
+                    "name": "audio",
+                    "type": "AUDIO",
+                    "link": 125
+                },
+                {
+                    "localized_name": "filename_prefix",
+                    "name": "filename_prefix",
+                    "type": "STRING",
+                    "widget": {
+                        "name": "filename_prefix"
+                    },
+                    "link": null
+                },
+                {
+                    "localized_name": "audioUI",
+                    "name": "audioUI",
+                    "type": "AUDIO_UI",
+                    "widget": {
+                        "name": "audioUI"
+                    },
+                    "link": null
+                }
+            ],
+            "outputs": [],
+            "properties": {
+                "cnr_id": "comfy-core",
+                "ver": "0.3.62"
+            },
+            "widgets_values": [
+                "audio/ComfyUI"
+            ]
+        }
+    ],
+    "links": [
+        [
+            100,
+            47,
+            1,
+            50,
+            0,
+            "*"
+        ],
+        [
+            114,
+            51,
+            0,
+            47,
+            1,
+            "*"
+        ],
+        [
+            122,
+            43,
+            0,
+            47,
+            2,
+            "STRING"
+        ],
+        [
+            123,
+            26,
+            0,
+            51,
+            0,
+            "AUDIO"
+        ],
+        [
+            124,
+            73,
+            0,
+            47,
+            0,
+            "TTS_ENGINE"
+        ],
+        [
+            125,
+            47,
+            0,
+            74,
+            0,
+            "AUDIO"
+        ]
+    ],
+    "groups": [],
+    "config": {},
+    "extra": {
+        "ds": {
+            "scale": 0.7247295000000165,
+            "offset": [
+                2232.260232273845,
+                -1457.8108693365157
+            ]
+        },
+        "frontendVersion": "1.25.11",
+        "ue_links": [],
+        "links_added_by_ue": [],
+        "VHS_latentpreview": false,
+        "VHS_latentpreviewrate": 0,
+        "VHS_MetadataImage": true,
+        "VHS_KeepIntermediate": true
+    },
+    "version": 0.4
+}
